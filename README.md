@@ -28,7 +28,7 @@ La detección de fraude en streaming impone restricciones duales: bajísima late
 Evaluar el desempeño de una arquitectura de procesamiento de datos en streaming para la detección de anomalías financieras en tiempo real, mediante un estudio de caso representativo del sector Fintech, con el fin de determinar su viabilidad técnica en términos de latencia, throughput y precisión bajo condiciones de desbalance extremo de clases y evolución de patrones
 
 
-## 📋 Objetivos Específicos
+## Objetivos Específicos
 Caracterizar el flujo de transacciones financieras y los requerimientos técnicos del caso de estudio (volumen, velocidad, variedad, desbalance de clases y patrones de concept drift), a partir de un conjunto de datos financiero público o sintético que simule las condiciones operativas de una Fintech.
 
 Diseñar una arquitectura de referencia que integre componentes de ingesta (Apache Kafka), procesamiento en streaming (Spark Streaming o Flink) y un modelo de detección de anomalías, especificando las decisiones de diseño relacionadas con ventaneo, estrategia de actualización del modelo y manejo del desbalance de clases.
